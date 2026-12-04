@@ -1,0 +1,6 @@
+{
+  "name": "BoltShare",
+  "description": "Ultra-fast direct offline file sharing for photos, videos, music, apps, and documents using high-speed local Wi-Fi, Wi-Fi Direct, and multi-stream sockets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
